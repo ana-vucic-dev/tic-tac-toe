@@ -15,6 +15,12 @@ export function initGameModeModal() {
     dialog.close();
   });
 
+  dialog.addEventListener('click', e => {
+    if (e.target === dialog) {
+      dialog.close();
+    }
+  });
+
   form.addEventListener('submit', e => {
     e.preventDefault();
 
