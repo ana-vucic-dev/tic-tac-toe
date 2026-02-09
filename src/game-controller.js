@@ -126,6 +126,13 @@ function disableCells() {
   });
 }
 
+function updateModeIndicator() {
+  const modeIndicator = document.getElementById('mode-indicator');
+
+  modeIndicator.textContent =
+    state.mode === 'casual' ? 'Casual Mode' : 'AI Mode';
+}
+
 export function setGameMode(mode) {
   if (state.mode === mode) return;
 
@@ -137,6 +144,8 @@ export function setGameMode(mode) {
   updateScoresUI();
   resetBoardUI(board, cells);
   enableCells();
+
+  updateModeIndicator();
 }
 
 function computerMove() {

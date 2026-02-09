@@ -60,6 +60,7 @@
       <a href="https://github.com/ana-vucic-dev/tic-tac-toe"
         target="_blank"
         rel="noopener noreferrer"
+        aria-label="View project on GitHub"
         tabindex="-1">Source Code
       </a>
     </nav>
@@ -128,7 +129,9 @@
       id="game-container"
       aria-label="Tic Tac Toe Game">
 
-      <section class="btn-container">
+      <section
+        class="btn-container"
+        aria-label="Restart game">
         <button
           id="restart-btn"
           class="btn"
@@ -141,6 +144,15 @@
             aria-hidden="true">Restart
           </span>
         </button>
+      </section>
+
+      <section
+        class="mode-badge-container"
+        aria-label="Selected game mode">
+        <p
+          id="mode-indicator"
+          class="mode-badge">
+        </p>
       </section>
 
       <section
