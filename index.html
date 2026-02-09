@@ -52,6 +52,8 @@
       <button
         id="game-mode"
         class="nav-button"
+        aria-haspopup="dialog"
+        aria-controls="game-mode-dialog"
         tabindex="-1">Game Mode
       </button>
 
@@ -62,6 +64,50 @@
       </a>
     </nav>
   </header>
+
+  <dialog
+    id="game-mode-dialog"
+    aria-labelledby="game-mode-title"
+    tabindex="-1">
+    <form id="game-mode-form">
+      <h1 id="game-mode-title">Game Mode</h1>
+      <p>Select how you want to play.</p>
+
+      <fieldset class="game-mode-options">
+        <legend class="visually-hidden">Game mode options</legend>
+
+        <label class="mode-card">
+          <input
+            type="radio"
+            name="game-mode"
+            value="casual"
+            checked>
+          <div class="mode-content">
+            <h2>Casual</h2>
+            <p>Play against a computer that makes random moves.</p>
+            <p>Relaxed and unpredictable — sometimes brilliant, sometimes chaotic.</p>
+          </div>
+        </label>
+
+        <label class="mode-card">
+          <input
+            type="radio"
+            name="game-mode"
+            value="ai">
+          <div class="mode-content">
+            <h2>AI</h2>
+            <p>Face a strategic opponent that tries to win or force a draw.</p>
+            <p>More challenging to beat — plan your moves wisely.</p>
+          </div>
+        </label>
+      </fieldset>
+
+      <div class="dialog-actions">
+        <button type="button" id="cancel-mode-btn">Cancel</button>
+        <button type="submit">Start Game</button>
+      </div>
+    </form>
+  </dialog>
 
   <main>
     <!-- Title for desktop screens -->
