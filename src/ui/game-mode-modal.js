@@ -24,5 +24,7 @@ export function initGameModeModal() {
 
     setGameMode(selectedMode);
     dialog.close();
+
+    document.dispatchEvent(new CustomEvent('gameModeConfirmed'));
   });
 }

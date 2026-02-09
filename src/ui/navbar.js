@@ -66,4 +66,8 @@ export function initNavbar() {
       closeMenu();
     }
   });
+
+  document.addEventListener('gameModeConfirmed', () => {
+    closeMenu();
+  });
 }
