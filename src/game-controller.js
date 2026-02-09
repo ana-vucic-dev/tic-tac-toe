@@ -126,6 +126,19 @@ function disableCells() {
   });
 }
 
+export function setGameMode(mode) {
+  if (state.mode === mode) return;
+
+  state.mode = mode;
+
+  resetGame();
+  saveGame();
+  renderGame();
+  updateScoresUI();
+  resetBoardUI(board, cells);
+  enableCells();
+}
+
 function computerMove() {
   if (!state.gameActive || state.currentPlayer !== 'O') {
     return;

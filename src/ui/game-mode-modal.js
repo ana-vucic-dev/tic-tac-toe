@@ -1,3 +1,5 @@
+import { setGameMode } from '../game-controller.js';
+
 export function initGameModeModal() {
   const gameModeBtn = document.getElementById('game-mode');
   const dialog = document.getElementById('game-mode-dialog');
