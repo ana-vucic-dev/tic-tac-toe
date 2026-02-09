@@ -1,5 +1,5 @@
 import { state, WINNING_SCORE } from './state.js';
-import { getComputerMove } from './ai.js';
+import { getRandomMove, getMinimaxMove } from './ai.js';
 
 import {
   placeMark,
@@ -146,6 +146,16 @@ export function setGameMode(mode) {
   enableCells();
 
   updateModeIndicator();
+}
+
+function getComputerMove() {
+  if (state.mode === 'casual') {
+    return getRandomMove(state.board);
+  }
+
+  if (state.mode === 'ai') {
+    return getMinimaxMove(state.board);
+  }
 }
 
 function computerMove() {
