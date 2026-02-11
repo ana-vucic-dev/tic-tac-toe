@@ -47,6 +47,7 @@ function loadGame() {
 function renderGame() {
   renderBoard();
   renderStatus();
+  updateModeIndicator();
 }
 
 function renderBoard() {
